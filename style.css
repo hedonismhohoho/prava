@@ -1,0 +1,51 @@
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+[hidden] { display: none !important; }
+body { margin: 0; background: #f7f5f0; color: #22262e; font: 20px/1.45 -apple-system, system-ui, sans-serif; }
+#app { max-width: 620px; margin: 0 auto; padding: calc(16px + env(safe-area-inset-top)) 20px calc(32px + env(safe-area-inset-bottom)); }
+h1 { font-size: 40px; margin: 16px 0 0; }
+button { font: inherit; color: inherit; cursor: pointer; border: 2px solid #ddd8cd; border-bottom-width: 5px; border-radius: 18px; background: #fff; padding: 14px 18px; touch-action: manipulation; }
+button:disabled { cursor: default; opacity: 1; color: inherit; }
+.main { display: block; width: 100%; margin-top: 20px; background: #2f9e5b; border-color: #227844; color: #fff; font-weight: 700; }
+.ghost { display: block; width: 100%; margin-top: 14px; }
+.muted, .foot, small { color: #7a7f89; } small { font-size: 15px; }
+.foot { font-size: 14px; text-align: center; margin-top: 32px; }
+header { display: flex; align-items: center; gap: 14px; color: #7a7f89; font-size: 16px; }
+header .x { border: 0; background: none; padding: 6px 10px; }
+.bar { flex: 1; height: 14px; background: #e6e1d6; border-radius: 9px; overflow: hidden; }
+.bar i { display: block; height: 100%; background: #2f9e5b; transition: width .3s; }
+.big { font-size: 26px; line-height: 1.35; }
+.center { text-align: center; padding-top: 6vh; }
+.emoji { font-size: 72px; }
+.card { background: #fff; border: 2px solid #ddd8cd; border-radius: 22px; padding: 22px; margin-top: 20px; text-align: center; }
+.sign { display: block; margin: 16px auto; max-width: 170px; max-height: 150px; }
+.x-road { display: block; margin: 12px auto; width: min(100%, 360px); }
+.opts { display: grid; gap: 12px; margin-top: 16px; }
+.opts.pics { grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); }
+.opts.pics .sign { margin: 8px auto; max-width: 110px; height: 100px; object-fit: contain; }
+button.good { background: #e3f5e9; border-color: #2f9e5b; }
+button.bad { background: #fdeaea; border-color: #e5484d; }
+button.picked { background: #e8f0fd; border-color: #2f6fe4; }
+.fb p { border-radius: 18px; padding: 14px 18px; }
+.fb.good p { background: #e3f5e9; } .fb.bad p { background: #fff1dc; }
+.pairs { display: grid; grid-template-columns: 1fr 1.4fr; gap: 14px; }
+.pairs > div { display: grid; grid-auto-rows: 100px; gap: 12px; }
+.pairs button { padding: 6px; font-size: 18px; }
+.pairs .sign { margin: 0 auto; max-height: 76px; max-width: 90px; }
+.path { display: grid; gap: 14px; margin: 24px 0; }
+.day { display: flex; align-items: center; gap: 18px; text-align: left; }
+.day b { flex: 0 0 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; background: #ffd84d; font-size: 24px; }
+.day.done b { background: #2f9e5b; color: #fff; }
+.day:disabled { opacity: .45; }
+.day small { display: block; }
+.scratch { position: relative; height: 220px; margin: 24px 0; border-radius: 22px; overflow: hidden; background: #fff0f3; border: 2px solid #f3c5d0; user-select: none; -webkit-user-select: none; }
+.secret { position: absolute; inset: 0; display: grid; place-content: center; font-size: 34px; font-weight: 700; color: #c2255c; }
+.scratch canvas { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; transition: opacity .6s; }
+.scratch canvas.gone { opacity: 0; pointer-events: none; }
+.new { display: inline-block; background: #fff3bf; border-radius: 99px; padding: 4px 14px; font-size: 16px; font-weight: 600; }
+.tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+.tabs button { font-size: 16px; padding: 8px 12px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 10px; }
+.tile { display: flex; flex-direction: column; align-items: center; justify-content: space-between; height: 124px; padding: 10px 6px 4px; }
+.tile img, .tile canvas { max-width: 76px; max-height: 76px; object-fit: contain; margin: auto; }
+.tile.locked { background: #efece4; }
+input { font: inherit; width: 100%; padding: 14px 18px; border: 2px solid #ddd8cd; border-radius: 18px; text-align: center; }
