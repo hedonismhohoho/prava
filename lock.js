@@ -18,7 +18,7 @@
 
   function ask() {
     box.innerHTML = `<main class="center"><div class="emoji">🔑</div><p class="big">Введи кодове слово</p>
-      <form><input type="password" autocapitalize="none" autocorrect="off" autocomplete="off" aria-label="Кодове слово">
+      <form><input type="text" lang="ru" spellcheck="false" autocapitalize="none" autocorrect="off" autocomplete="off" aria-label="Кодове слово">
       <button class="main">Відкрити</button></form><p class="muted"></p></main>`;
     const form = box.querySelector("form"), msg = box.querySelector(".muted"), button = box.querySelector("button");
     form.onsubmit = async e => {
