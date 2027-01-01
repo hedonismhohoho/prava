@@ -75,5 +75,13 @@ button.picked { background: var(--pick); border-color: var(--acc); }
 .tile img, .tile canvas { max-width: 76px; max-height: 76px; object-fit: contain; margin: auto; }
 .tile.locked { background: var(--soft); }
 input { font: inherit; width: 100%; padding: 14px 18px; border: 2px solid var(--line); border-radius: 18px; background: var(--card); color: var(--ink); text-align: center; }
+.got { font-size: 26px; font-weight: 700; margin: 4px 0; }
+.shop { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; margin: 16px 0 32px; }
+.item { background: var(--card); border: 2px solid var(--line); border-radius: 18px; padding: 10px; text-align: center; display: grid; gap: 6px; }
+.item.on { border-color: #55b98c; }
+.item p { margin: 0; font-size: 15px; }
+.item .mini svg { display: block; width: 72px; height: 106px; margin: 0 auto; }
+.item button { border: 2px solid var(--line); background: var(--card); border-radius: 12px; padding: 8px 4px; font-size: 16px; }
+.item button:disabled { opacity: .55; }
 
 .secret { font-size: 19px; white-space: pre-line; }
